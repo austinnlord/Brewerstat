@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Team Overview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="yelich.html">Christian Yelich</a></li>
+            <li><a href="chourio.html">Jackson Chourio</a></li>
+            <li><a href="contreras.html">William Contreras</a></li>
+            <li><a href="team.html">Team Overview</a></li>
+        </ul>
+    </nav>
+
+    <h1>2025 Brewers Team Stats</h1>
+    <h2>Regular Season Summary</h2>
+
+    <p><strong>Record:</strong> 97–65 | <strong>Runs Scored:</strong> 806 | <strong>Runs Allowed:</strong> 634</p>
+    <p><strong>Team AVG:</strong> .258 | <strong>OBP:</strong> .332 | <strong>SLG:</strong> .403</p>
+
+    <h2>MLB Team Rankings (2025)</h2>
+    <ul>
+        <li><strong>Hits:</strong> 5th</li>
+        <li><strong>Batting Average:</strong> 2nd (.258)</li>
+        <li><strong>OPS:</strong> 3rd (.735)</li>
+        <li><strong>OBP:</strong> 3rd (.332)</li>
+        <li><strong>Runs Scored:</strong> 3rd (806)</li>
+        <li><strong>Stolen Bases:</strong> 2nd (164)</li>
+        <li><strong>Home Runs:</strong> 9th (166)</li>
+        <li><strong>Errors:</strong> 30th (worst in MLB)</li>
+        <li><strong>Wins:</strong> 1st (97)</li>
+        <li><strong>Strikeouts:</strong> 5th (1,266)</li>
+        <li><strong>ERA:</strong> 3rd (3.42)</li>
+    </ul>
+
+    <p>Source: <a href="https://www.baseball-reference.com/leagues/majors/2025.shtml" target="_blank">Baseball Reference
+            2025</a></p>
+
+    <h2>Team Video</h2>
+    <video id="brewersVideo" width="600" autoplay muted playsinline>
+        <source src="images/team2.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <p>Video: Milwaukee Brewers 2025 team footage</p>
+
+    <script>
+        const video = document.getElementById('brewersVideo');
+        let playCount = 0;
+
+        video.addEventListener('ended', () => {
+            playCount++;
+            if (playCount < 5) {
+                video.play();
+            }
+        });
+    </script>
